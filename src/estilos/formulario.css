@@ -1,0 +1,8 @@
+section {
+    min-height: 65vh;
+}
+#recuperar-contraseña{
+    color: rgb(62, 62, 148);
+    text-decoration: underline;
+    cursor: pointer;
+}
